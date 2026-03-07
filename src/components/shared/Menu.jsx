@@ -4,7 +4,7 @@ import "../../styles/menu.css";
 import logo from "../../assets/logovet.png";
 const Menu = () => {
   return (
-    <Navbar expand="lg" className="vet-navbar">
+    <Navbar expand="md" className="vet-navbar">
       <Container className="vet-container">
         <Navbar.Brand as={Link} to="/" className="vet-brand">
           <img
