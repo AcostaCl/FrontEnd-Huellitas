@@ -1,27 +1,15 @@
-import React from "react";
+import { Container, Button } from "react-bootstrap";
+import { Link } from "react-router";
+import "../../styles/error404.css";
 
 const Error404 = () => {
   return (
-    <div>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate autem
-        rerum sit consequatur! Doloremque, nihil rem recusandae nulla,
-        architecto dolorum commodi mollitia perspiciatis sapiente voluptatibus
-        praesentium, laboriosam natus. Dolore, eos?
-      </p>
-
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate autem
-        rerum sit consequatur! Doloremque, nihil rem recusandae nulla,
-        architecto dolorum commodi mollitia perspiciatis sapiente voluptatibus
-        praesentium, laboriosam natus. Dolore, eos?
-      </p>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate autem
-        rerum sit consequatur! Doloremque, nihil rem recusandae nulla,
-        architecto dolorum commodi mollitia perspiciatis sapiente voluptatibus
-        praesentium, laboriosam natus. Dolore, eos?
-      </p>
+    <div className="error404-container">
+      <Container className="error404-content text-center">
+        <Button as={Link} to="/" className="error404-btn">
+          Volver al inicio
+        </Button>
+      </Container>
     </div>
   );
 };
