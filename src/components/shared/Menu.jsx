@@ -1,11 +1,19 @@
 import { Container, Nav, Navbar } from "react-bootstrap";
 import { Link } from "react-router";
-
+import "../../styles/menu.css";
+import logo from "../../assets/logovet.png";
 const Menu = () => {
   return (
     <Navbar expand="lg" className="vet-navbar">
-      <Container className="navbar-container">
-        <Navbar.Brand as={Link} to="/" className="vet-brand"></Navbar.Brand>
+      <Container className="vet-container">
+        <Navbar.Brand as={Link} to="/" className="vet-brand">
+          <img
+            src={logo}
+            alt="Logo Huellitas Vet"
+            className=" img-fluid"
+            width={140}
+          />
+        </Navbar.Brand>
         <Navbar.Toggle aria-controls="main-navbar" />
         <Navbar.Collapse id="main-navbar">
           <Nav className="mx-auto vet-nav">

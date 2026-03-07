@@ -1,0 +1,52 @@
+.vet-navbar {
+  background-color: #fcf7eb;
+  border-bottom: 1px solid #e8e3d9;
+  padding: 14px 0;
+  overflow: hidden;
+}
+
+.vet-container {
+  max-width: 1200px;
+}
+
+.vet-nav .nav-link {
+  color: #1e4c72;
+  font-weight: 500;
+  font-size: 15px;
+  position: relative;
+  text-decoration: none;
+}
+
+.vet-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #f4b400;
+  transition: width 0.3s ease;
+}
+.vet-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.vet-buttom {
+  background: #1e4c72;
+  color: white;
+  text-decoration: none;
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.vet-buttom:hover {
+  background: #163a57;
+  color: white;
+}
+@media (max-width: 992px) {
+  .vet-nav .nav-link::after {
+    display: none;
+  }
+}
