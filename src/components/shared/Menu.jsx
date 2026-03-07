@@ -31,6 +31,9 @@ const Menu = () => {
             </Nav.Link>
           </Nav>
           <div className="vet-botones">
+            <Link to="/registro" className="vet-outline">
+              Registrarse
+            </Link>
             <Link to="/login" className="vet-buttom">
               Iniciar Sesión
             </Link>

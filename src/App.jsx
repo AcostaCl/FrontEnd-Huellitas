@@ -9,6 +9,7 @@ import Menu from "../src/components/shared/Menu";
 import Footer from "../src/components/shared/Footer";
 import Pacientes from "../src/components/pages/Patients";
 import Turnos from "../src/components/pages/Appointments";
+import Registro from "../src/components/pages/Register";
 import { BrowserRouter, Route, Routes } from "react-router";
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
           <Route path="/pacientes" element={<Pacientes />} />
           <Route path="/turnos" element={<Turnos />} />
           <Route path="*" element={<Error404 />} />
+          <Route path="/registro" element={<Registro />} />
         </Routes>
         <Footer></Footer>
       </BrowserRouter>

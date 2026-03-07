@@ -31,6 +31,11 @@
   width: 100%;
 }
 
+.vet-botones {
+  display: flex;
+  gap: 5px;
+}
+
 .vet-buttom {
   background: #1e4c72;
   color: white;
@@ -45,8 +50,39 @@
   background: #163a57;
   color: white;
 }
+
+.vet-outline {
+  border: 2px solid #1e4c72;
+  color: #1e4c72;
+  padding: 6px 20px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+.vet-outline:hover {
+  background: #1e4c72;
+  color: white;
+}
+
 @media (max-width: 992px) {
   .vet-nav .nav-link::after {
     display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .vet-botones {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 15px;
+    gap: 10px;
+  }
+
+  .vet-buttom,
+  .vet-outline {
+    width: 100%;
+    text-align: center;
   }
 }
