@@ -1,5 +1,7 @@
 import { Col, Container, Row } from "react-bootstrap";
 import "../../styles/about-us.css";
+import CountUp from "react-countup";
+import { FaPaw, FaHeart, FaUserMd } from "react-icons/fa";
 const AboutUs = () => {
   return (
     <div>
@@ -50,6 +52,62 @@ const AboutUs = () => {
                 Hoy seguimos creciendo gracias a la confianza de nuestros
                 clientes y al compromiso de nuestro equipo.
               </p>
+            </Col>
+          </Row>
+        </Container>
+      </section>
+      <section className="seccion-contador">
+        <Container>
+          <Row>
+            <Col md={4} className="bloque-contador">
+              <h3>
+                <CountUp end={500} duration={3} />+
+              </h3>
+              <p>Mascotas atendidas</p>
+            </Col>
+
+            <Col md={4} className="bloque-contador">
+              <h3>
+                <CountUp end={200} duration={3} />+
+              </h3>
+              <p>Cirugías realizadas</p>
+            </Col>
+
+            <Col md={4} className="bloque-contador">
+              <h3>
+                <CountUp end={1000} duration={3} />+
+              </h3>
+              <p>Clientes felices</p>
+            </Col>
+          </Row>
+        </Container>
+      </section>
+      <section className="seccion-valores">
+        <Container>
+          <h2 className="titulo-seccion">Nuestros Valores</h2>
+          <Row>
+            <Col md={4}>
+              <div className="tarjeta-valor">
+                <FaHeart className="icono-valor" />
+                <h4>Amor por los animales</h4>
+                <p>
+                  Cuidamos cada mascota como si fuera parte de nuestra familia.
+                </p>
+              </div>
+            </Col>
+            <Col md={4}>
+              <div className="tarjeta-valor">
+                <FaUserMd className="icono-valor" />
+                <h4>Profesionalismo</h4>
+                <p>Contamos con veterinarios altamente capacitados.</p>
+              </div>
+            </Col>
+            <Col md={4}>
+              <div className="tarjeta-valor">
+                <FaPaw className="icono-valor" />
+                <h4>Compromiso</h4>
+                <p>Trabajamos cada día por la salud y bienestar animal.</p>
+              </div>
             </Col>
           </Row>
         </Container>
