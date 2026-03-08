@@ -143,3 +143,61 @@
   color: #f5c542;
   margin-bottom: 15px;
 }
+
+.seccion-equipo {
+  background: #f7f9fc;
+  padding: 50px 20px;
+}
+
+.subtitulo-equipo {
+  text-align: center;
+  color: #6c7a89;
+  margin-top: -40px;
+  margin-bottom: 60px;
+}
+
+.tarjeta-equipo {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: all 0.35s ease;
+  height: 100%;
+}
+
+.tarjeta-equipo:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+.contenedor-foto {
+  overflow: hidden;
+}
+
+.tarjeta-equipo img {
+  height: 260px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.tarjeta-equipo:hover img {
+  transform: scale(1.08);
+}
+
+.tarjeta-equipo .card-body {
+  text-align: center;
+  padding: 25px;
+}
+
+.especialidad {
+  display: inline-block;
+  background: #f5c542;
+  color: #1e4c72;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}

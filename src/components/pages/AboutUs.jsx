@@ -122,7 +122,7 @@ const AboutUs = () => {
             <Col md={4}>
               <Card className="tarjeta-equipo">
                 <div className="contenedor-foto">
-                  <Card.Img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg" />
+                  <Card.Img src="https://images.pexels.com/photos/6235648/pexels-photo-6235648.jpeg" />
                 </div>
                 <Card.Body>
                   <Card.Title>Dra. Laura Gómez</Card.Title>
@@ -136,7 +136,7 @@ const AboutUs = () => {
             <Col md={4}>
               <Card className="tarjeta-equipo">
                 <div className="contenedor-foto">
-                  <Card.Img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg" />
+                  <Card.Img src="https://images.pexels.com/photos/6235648/pexels-photo-6235648.jpeg" />
                 </div>
                 <Card.Body>
                   <Card.Title>Dr. Martín López</Card.Title>
@@ -151,7 +151,7 @@ const AboutUs = () => {
             <Col md={4}>
               <Card className="tarjeta-equipo">
                 <div className="contenedor-foto">
-                  <Card.Img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg" />
+                  <Card.Img src="https://images.pexels.com/photos/6235648/pexels-photo-6235648.jpeg" />
                 </div>
 
                 <Card.Body>
