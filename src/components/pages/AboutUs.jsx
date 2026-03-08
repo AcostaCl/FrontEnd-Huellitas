@@ -1,4 +1,4 @@
-import { Col, Container, Row } from "react-bootstrap";
+import { Col, Container, Row, Card } from "react-bootstrap";
 import "../../styles/about-us.css";
 import CountUp from "react-countup";
 import { FaPaw, FaHeart, FaUserMd } from "react-icons/fa";
@@ -108,6 +108,60 @@ const AboutUs = () => {
                 <h4>Compromiso</h4>
                 <p>Trabajamos cada día por la salud y bienestar animal.</p>
               </div>
+            </Col>
+          </Row>
+        </Container>
+      </section>
+      <section className="seccion-equipo">
+        <Container>
+          <h2 className="titulo-seccion">Nuestro Equipo Veterinario</h2>
+          <p className="d-flex justify-content-center mb-4">
+            Profesionales apasionados por el cuidado y bienestar de cada mascota
+          </p>
+          <Row>
+            <Col md={4}>
+              <Card className="tarjeta-equipo">
+                <div className="contenedor-foto">
+                  <Card.Img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg" />
+                </div>
+                <Card.Body>
+                  <Card.Title>Dra. Laura Gómez</Card.Title>
+                  <span className="especialidad">Clínica felina</span>
+                  <Card.Text>
+                    Especialista en medicina preventiva y cuidado de gatos.
+                  </Card.Text>
+                </Card.Body>
+              </Card>
+            </Col>
+            <Col md={4}>
+              <Card className="tarjeta-equipo">
+                <div className="contenedor-foto">
+                  <Card.Img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg" />
+                </div>
+                <Card.Body>
+                  <Card.Title>Dr. Martín López</Card.Title>
+                  <span className="especialidad">Cirugía veterinaria</span>
+                  <Card.Text>
+                    Experto en cirugía y tratamientos avanzados.
+                  </Card.Text>
+                </Card.Body>
+              </Card>
+            </Col>
+
+            <Col md={4}>
+              <Card className="tarjeta-equipo">
+                <div className="contenedor-foto">
+                  <Card.Img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg" />
+                </div>
+
+                <Card.Body>
+                  <Card.Title>Dra. Sofía Pérez</Card.Title>
+                  <span className="especialidad">Diagnóstico</span>
+                  <Card.Text>
+                    Especialista en diagnóstico clínico y estudios veterinarios.
+                  </Card.Text>
+                </Card.Body>
+              </Card>
             </Col>
           </Row>
         </Container>
