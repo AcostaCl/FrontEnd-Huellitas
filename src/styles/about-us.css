@@ -94,3 +94,20 @@
   grid-column: span 2;
   height: 140px;
 }
+
+.seccion-contador {
+  background: #f5c542;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.bloque-contador h3 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #1e4c72;
+}
+
+.bloque-contador p {
+  font-weight: 500;
+  color: #1e4c72;
+}
