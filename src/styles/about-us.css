@@ -32,3 +32,65 @@
   font-size: 20px;
   text-align: left;
 }
+
+.seccion-historia {
+  background: white;
+  padding: 30px 20px;
+}
+
+.seccion-historia h2 {
+  color: #1e4c72;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.seccion-historia h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #f5c542;
+  display: block;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+.frase-destacada {
+  font-size: 20px;
+  font-style: italic;
+  color: #1e4c72;
+  border-left: 4px solid #f5c542;
+  padding-left: 15px;
+  margin: 25px 0;
+}
+
+.grid-imagenes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 180px 180px;
+  gap: 15px;
+}
+
+.item-grid {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.item-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.item-grid:hover img {
+  transform: scale(1.05);
+}
+
+.item-grande {
+  grid-row: span 2;
+}
+
+.item-ancho {
+  grid-column: span 2;
+  height: 140px;
+}
