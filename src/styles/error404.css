@@ -23,3 +23,18 @@
   max-width: 600px;
   padding: 20px;
 }
+
+.btn-home {
+  background: #ffd54f;
+  border: none;
+  color: #333;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 30px;
+  transition: all 0.25s ease;
+}
+
+.btn-home:hover {
+  transform: scale(1.05);
+  background: #ffc107;
+}
