@@ -2,6 +2,7 @@ import { Container, Row, Col, Form, Button } from "react-bootstrap";
 import { useForm } from "react-hook-form";
 import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope } from "react-icons/fa";
 import Swal from "sweetalert2";
+import "../../styles/contact-us.css";
 const ContactUs = () => {
   const {
     register,
@@ -146,6 +147,14 @@ const ContactUs = () => {
             </Col>
           </Row>
         </Container>
+      </section>
+
+      <section className="mapa-contacto">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.105916739557!2d-65.207167!3d-26.836583299999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94225d3ad7f30f1d%3A0xf8606cd659b8e3e4!2sRollingCode%20School!5e0!3m2!1ses-419!2sar!4v1760293796926"
+          loading="lazy"
+          title="Mapa veterinaria"
+        ></iframe>
       </section>
     </div>
   );
