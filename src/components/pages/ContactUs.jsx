@@ -67,7 +67,7 @@ const ContactUs = () => {
                 onSubmit={handleSubmit(enviarFormulario)}
                 className="formulario-contacto"
               >
-                <Form.Group className="mb-3">
+                <Form.Group className="mb-3" controlId="formNombre">
                   <Form.Label>Nombre</Form.Label>
                   <Form.Control
                     type="text"
@@ -89,7 +89,7 @@ const ContactUs = () => {
                     {errors.nombre?.message}
                   </Form.Control.Feedback>
                 </Form.Group>
-                <Form.Group className="mb-3">
+                <Form.Group className="mb-3" controlId="formEmail">
                   <Form.Label>Email</Form.Label>
                   <Form.Control
                     type="email"
@@ -116,7 +116,7 @@ const ContactUs = () => {
                     {errors.email?.message}
                   </Form.Control.Feedback>
                 </Form.Group>
-                <Form.Group className="mb-3">
+                <Form.Group className=" mb-3 " controlId="formMensaje">
                   <Form.Label>Mensaje</Form.Label>
                   <Form.Control
                     as="textarea"
