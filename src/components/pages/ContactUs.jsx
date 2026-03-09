@@ -1,7 +1,24 @@
-import { Container, Row, Col } from "react-bootstrap";
+import { Container, Row, Col, Form, Button } from "react-bootstrap";
+import { useForm } from "react-hook-form";
 import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope } from "react-icons/fa";
-
+import Swal from "sweetalert2";
 const ContactUs = () => {
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+    reset,
+  } = useForm();
+
+  const enviarFormulario = (data) => {
+    Swal.fire({
+      title: "Mensaje enviado",
+      text: "Gracias por contactarnos, te responderemos a la brevedad.",
+      icon: "success",
+    });
+
+    reset();
+  };
   return (
     <div>
       <section className="hero-contacto">
@@ -43,6 +60,89 @@ const ContactUs = () => {
                   </div>
                 </li>
               </ul>
+            </Col>
+            <Col md={6}>
+              <h3 className="mb-4">Enviar un mensaje</h3>
+              <Form
+                onSubmit={handleSubmit(enviarFormulario)}
+                className="formulario-contacto"
+              >
+                <Form.Group className="mb-3">
+                  <Form.Label>Nombre</Form.Label>
+                  <Form.Control
+                    type="text"
+                    placeholder="Por ejemplo: Miguel Pérez"
+                    {...register("nombre", {
+                      required: "El nombre es obligatorio",
+                      minLength: {
+                        value: 3,
+                        message: "El mínimo de caracteres es 3",
+                      },
+                      maxLength: {
+                        value: 50,
+                        message: "El máximo de caracteres permitido es 50",
+                      },
+                    })}
+                    isInvalid={errors.nombre}
+                  />
+                  <Form.Control.Feedback type="invalid">
+                    {errors.nombre?.message}
+                  </Form.Control.Feedback>
+                </Form.Group>
+                <Form.Group className="mb-3">
+                  <Form.Label>Email</Form.Label>
+                  <Form.Control
+                    type="email"
+                    placeholder="ejemplo@email.com"
+                    {...register("email", {
+                      required: "El email es obligatorio",
+                      pattern: {
+                        value:
+                          /^[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/,
+                        message: "Ingresá un email válido",
+                      },
+                      minLength: {
+                        value: 3,
+                        message: "El mínimo de caracteres es 3",
+                      },
+                      maxLength: {
+                        value: 50,
+                        message: "El máximo de caracteres permitidos es 50",
+                      },
+                    })}
+                    isInvalid={errors.email}
+                  />
+                  <Form.Control.Feedback type="invalid">
+                    {errors.email?.message}
+                  </Form.Control.Feedback>
+                </Form.Group>
+                <Form.Group className="mb-3">
+                  <Form.Label>Mensaje</Form.Label>
+                  <Form.Control
+                    as="textarea"
+                    rows={4}
+                    placeholder="Escribí tu consulta (máximo 500 caracteres)"
+                    {...register("mensaje", {
+                      required: "El mensaje es requerido",
+                      minLength: {
+                        value: 3,
+                        message: "El mínimo de caracteres permitidos es 3",
+                      },
+                      maxLength: {
+                        value: 200,
+                        message: "El máximo de caracteres permitidos es 200",
+                      },
+                    })}
+                    isInvalid={errors.mensaje}
+                  />
+                  <Form.Control.Feedback type="invalid">
+                    {errors.mensaje?.message}
+                  </Form.Control.Feedback>
+                </Form.Group>
+                <Button className="boton-enviar" type="submit">
+                  Enviar mensaje
+                </Button>
+              </Form>
             </Col>
           </Row>
         </Container>
