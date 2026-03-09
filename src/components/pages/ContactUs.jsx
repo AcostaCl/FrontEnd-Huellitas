@@ -27,6 +27,14 @@ const ContactUs = () => {
           <h1>Contacto</h1>
           <p>Estamos para ayudarte con cualquier consulta sobre tu mascota</p>
         </Container>
+        <div className="wave">
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path
+              d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,53.3C1120,53,1280,75,1360,85.3L1440,96L1440,120L0,120Z"
+              fill="#f9fbff"
+            ></path>
+          </svg>
+        </div>
       </section>
       <section className="seccion-contacto">
         <Container>
