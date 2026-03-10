@@ -1,7 +1,15 @@
-import React from "react";
+import { Container, Row, Col } from "react-bootstrap";
 
 const Login = () => {
-  return <div></div>;
+  return (
+    <section>
+      <Container>
+        <Row>
+          <Col>Login</Col>
+        </Row>
+      </Container>
+    </section>
+  );
 };
 
 export default Login;
