@@ -1,11 +1,16 @@
 import { Container, Row, Col } from "react-bootstrap";
+import loginLogo from "../../assets/logo2vet.png";
 
 const Login = () => {
   return (
-    <section>
-      <Container>
-        <Row>
-          <Col>Login</Col>
+    <section className="contenedor-login">
+      <Container fluid className="h-100">
+        <Row className="h-100">
+          <Col md={6} className="panel-izquierdo">
+            <div className="info-login"></div>
+          </Col>
+          <img src={loginLogo} alt="Logo veterinaria" width={250} />
+          <Col md={6}></Col>
         </Row>
       </Container>
     </section>
