@@ -1,9 +1,10 @@
 import { useForm } from "react-hook-form";
-import { Container, Row, Col, Form } from "react-bootstrap";
+import { Container, Row, Col, Form, Button } from "react-bootstrap";
 import { FaUserAlt, FaLock } from "react-icons/fa";
 import Swal from "sweetalert2";
 import "../../styles/login.css";
 import loginLogo from "../../assets/logo2vet.png";
+import { Link } from "react-router";
 
 const Login = () => {
   const {
@@ -105,6 +106,31 @@ const Login = () => {
                   </Form.Text>
                 )}
               </Form.Group>
+              <Button type="submit" className="boton-login">
+                Ingresar
+              </Button>
+
+              <div className="text-center mt-3">
+                <Button
+                  variant="link"
+                  className="p-0 text-primary text-decoration-none"
+                  as={Link}
+                  to="/error404"
+                >
+                  ¿Olvidaste tu contraseña?
+                </Button>
+              </div>
+              <div className="mt-3 d-flex justify-content-center align-items-center gap-1">
+                <span className="text-muted small">¿No tienes cuenta?</span>
+                <Button
+                  variant="link"
+                  className="p-0 text-primary fw-bold text-decoration-none"
+                  as={Link}
+                  to="/register"
+                >
+                  Registrarse
+                </Button>
+              </div>
             </Form>
           </Col>
         </Row>
