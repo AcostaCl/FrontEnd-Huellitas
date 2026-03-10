@@ -41,10 +41,25 @@
   }
 
   50% {
-    transform: translateY(-40px) scale(1.03);
+    transform: translateY(-40px) scale(3.03);
   }
 
   100% {
     transform: translateY(0px) scale(1);
   }
+}
+
+.panel-izquierdo {
+  background: linear-gradient(135deg, #1e4c72, #4268c7, #6aaacc);
+  clip-path: ellipse(100% 100% at 0% 50%);
+  position: relative;
+  z-index: 2;
+}
+
+.panel-formulario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
 }
