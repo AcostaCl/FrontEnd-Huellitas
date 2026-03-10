@@ -10,7 +10,14 @@ const Login = () => {
             <div className="info-login"></div>
           </Col>
           <img src={loginLogo} alt="Logo veterinaria" width={250} />
-          <Col md={6}></Col>
+          <Col md={6} className="panel-formulario">
+            <div className="tarjeta-login">
+              <div className="encabezado-login">
+                <h2>Bienvenido</h2>
+                <p className="text-muted">Inicia sesión para continuar</p>
+              </div>
+            </div>
+          </Col>
         </Row>
       </Container>
     </section>
