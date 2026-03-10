@@ -38,9 +38,22 @@ const Login = () => {
       <Container fluid className="h-100">
         <Row className="h-100">
           <Col md={6} className="panel-izquierdo">
-            <div className="info-login"></div>
+            <div className="info-login">
+              <svg className="blob blob1" viewBox="0 0 600 600">
+                <path
+                  d="M421,309Q407,368,354,396Q301,424,240,421Q179,418,137,372Q95,326,104,264Q113,202,155,160Q197,118,259,98Q321,78,371,114Q421,150,430,206Q439,262,421,309Z"
+                  fill="#ffffff20"
+                />
+              </svg>
+              <svg className="blob blob2" viewBox="0 0 600 600">
+                <path
+                  d="M414,302Q389,354,342,389Q295,424,236,420Q177,416,148,368Q119,320,115,261Q111,202,154,166Q197,130,252,105Q307,80,360,106Q413,132,424,191Q435,250,414,302Z"
+                  fill="#ffffff15"
+                />
+              </svg>
+              <img src={loginLogo} alt="Logo veterinaria" width={250} />
+            </div>
           </Col>
-          <img src={loginLogo} alt="Logo veterinaria" width={250} />
           <Col md={6} className="panel-formulario">
             <div className="tarjeta-login">
               <div className="encabezado-login">
