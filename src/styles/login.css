@@ -118,3 +118,22 @@
   border-color: #2c7da0;
   box-shadow: 0 0 0 3px rgba(44, 125, 160, 0.2);
 }
+
+.boton-login {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2c7da0, #52b788);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.boton-login:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.boton-login:active {
+  transform: scale(0.97);
+}
