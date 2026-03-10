@@ -63,3 +63,29 @@
   position: relative;
   z-index: 2;
 }
+
+.tarjeta-login {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.tarjeta-login:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.2);
+}
+
+.encabezado-login {
+  margin-bottom: 25px;
+}
+
+.encabezado-login h2 {
+  font-weight: 700;
+  color: #1e4c72;
+}
