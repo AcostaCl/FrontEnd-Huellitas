@@ -64,6 +64,19 @@ const Login = () => {
                   />
                 </div>
               </Form.Group>
+              <Form.Group className="mb-3" controlId="password">
+                <Form.Label>Contraseña *</Form.Label>
+                <div className="campo-input">
+                  <FaLock />
+                  <Form.Control
+                    type="password"
+                    placeholder="Ingresa tu contraseña"
+                    {...register("password", {
+                      required: "La contraseña es obligatoria",
+                    })}
+                  />
+                </div>
+              </Form.Group>
             </Form>
           </Col>
         </Row>
