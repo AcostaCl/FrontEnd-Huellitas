@@ -137,3 +137,25 @@
 .boton-login:active {
   transform: scale(0.97);
 }
+
+@media (max-width: 768px) {
+  .panel-izquierdo {
+    display: none;
+  }
+
+  .contenedor-login {
+    background: linear-gradient(135deg, #1e4c72, #2c7da0);
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .panel-formulario {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .tarjeta-login {
+    background: white;
+    width: 90%;
+  }
+}
