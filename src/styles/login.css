@@ -6,3 +6,45 @@
   display: flex;
   align-items: center;
 }
+
+.info-login {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.blob {
+  position: absolute;
+  z-index: 1;
+  animation: blobFlotar 15s ease-in-out infinite;
+}
+
+.blob1 {
+  width: 420px;
+  top: 5%;
+  left: 5%;
+}
+
+.blob2 {
+  width: 320px;
+  bottom: 2%;
+  right: 10%;
+  animation-delay: 4s;
+}
+
+@keyframes blobFlotar {
+  0% {
+    transform: translateY(0px) scale(1);
+  }
+
+  50% {
+    transform: translateY(-40px) scale(1.03);
+  }
+
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+}
