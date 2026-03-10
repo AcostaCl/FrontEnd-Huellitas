@@ -60,91 +60,92 @@ const Login = () => {
                 <h2>Bienvenido</h2>
                 <p className="text-muted">Inicia sesión para continuar</p>
               </div>
-            </div>
-            <Form
-              onSubmit={handleSubmit(manejarLogin, mostrarError)}
-              noValidate
-            >
-              <Form.Group className="mb-3" controlId="email">
-                <Form.Label>Correo electrónico *</Form.Label>
-                <div className="campo-input">
-                  <FaUserAlt />
-                  <Form.Control
-                    type="email"
-                    placeholder="Ej: mail@gmail.com"
-                    className={`input-field ${
-                      errors.email ? "is-invalid" : ""
-                    }`}
-                    {...register("email", {
-                      required: "El email es obligatorio",
-                      pattern: {
-                        value:
-                          /^[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/,
-                        message:
-                          "El email debe tener un formato valido, por ej: pedro@gmail.com",
-                      },
-                    })}
-                  />
-                </div>
-                {errors.email && (
-                  <Form.Text className="text-danger small">
-                    {errors.email.message}
-                  </Form.Text>
-                )}
-              </Form.Group>
-              <Form.Group className="mb-3" controlId="password">
-                <Form.Label>Contraseña *</Form.Label>
-                <div className="campo-input">
-                  <FaLock />
-                  <Form.Control
-                    type="password"
-                    placeholder="Ingresa tu contraseña"
-                    className={`input-field ${
-                      errors.password ? "is-invalid" : ""
-                    }`}
-                    {...register("password", {
-                      required: "La contraseña es obligatoria",
-                      pattern: {
-                        value:
-                          /^(?=.*\d)(?=.*[\u0021-\u002b\u003c-\u0040])(?=.*[A-Z])(?=.*[a-z])\S{8,16}$/,
-                        message:
-                          "La contraseña debe tener entre 8 y 16 caracteres, al menos un dígito, al menos una minúscula, al menos una mayúscula y al menos un caracter no alfanumérico.",
-                      },
-                    })}
-                  />
-                </div>
-                {errors.password && (
-                  <Form.Text className="text-danger small">
-                    {errors.password.message}
-                  </Form.Text>
-                )}
-              </Form.Group>
-              <Button type="submit" className="boton-login">
-                Ingresar
-              </Button>
 
-              <div className="text-center mt-3">
-                <Button
-                  variant="link"
-                  className="p-0 text-primary text-decoration-none"
-                  as={Link}
-                  to="/error404"
-                >
-                  ¿Olvidaste tu contraseña?
+              <Form
+                onSubmit={handleSubmit(manejarLogin, mostrarError)}
+                noValidate
+              >
+                <Form.Group className="mb-3" controlId="email">
+                  <Form.Label>Correo electrónico *</Form.Label>
+                  <div className="campo-input">
+                    <FaUserAlt />
+                    <Form.Control
+                      type="email"
+                      placeholder="Ej: mail@gmail.com"
+                      className={`input-field ${
+                        errors.email ? "is-invalid" : ""
+                      }`}
+                      {...register("email", {
+                        required: "El email es obligatorio",
+                        pattern: {
+                          value:
+                            /^[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/,
+                          message:
+                            "El email debe tener un formato valido, por ej: pedro@gmail.com",
+                        },
+                      })}
+                    />
+                  </div>
+                  {errors.email && (
+                    <Form.Text className="text-danger small">
+                      {errors.email.message}
+                    </Form.Text>
+                  )}
+                </Form.Group>
+                <Form.Group className="mb-3" controlId="password">
+                  <Form.Label>Contraseña *</Form.Label>
+                  <div className="campo-input">
+                    <FaLock />
+                    <Form.Control
+                      type="password"
+                      placeholder="Ingresa tu contraseña"
+                      className={`input-field ${
+                        errors.password ? "is-invalid" : ""
+                      }`}
+                      {...register("password", {
+                        required: "La contraseña es obligatoria",
+                        pattern: {
+                          value:
+                            /^(?=.*\d)(?=.*[\u0021-\u002b\u003c-\u0040])(?=.*[A-Z])(?=.*[a-z])\S{8,16}$/,
+                          message:
+                            "La contraseña debe tener entre 8 y 16 caracteres, al menos un dígito, al menos una minúscula, al menos una mayúscula y al menos un caracter no alfanumérico.",
+                        },
+                      })}
+                    />
+                  </div>
+                  {errors.password && (
+                    <Form.Text className="text-danger small">
+                      {errors.password.message}
+                    </Form.Text>
+                  )}
+                </Form.Group>
+                <Button type="submit" className="boton-login">
+                  Ingresar
                 </Button>
-              </div>
-              <div className="mt-3 d-flex justify-content-center align-items-center gap-1">
-                <span className="text-muted small">¿No tienes cuenta?</span>
-                <Button
-                  variant="link"
-                  className="p-0 text-primary fw-bold text-decoration-none"
-                  as={Link}
-                  to="/register"
-                >
-                  Registrarse
-                </Button>
-              </div>
-            </Form>
+
+                <div className="text-center mt-3">
+                  <Button
+                    variant="link"
+                    className="p-0 text-primary text-decoration-none"
+                    as={Link}
+                    to="/error404"
+                  >
+                    ¿Olvidaste tu contraseña?
+                  </Button>
+                </div>
+                <div className="mt-3 d-flex justify-content-center align-items-center gap-1">
+                  <span className="text-muted small">¿No tienes cuenta?</span>
+                  <Button
+                    variant="link"
+                    className="p-0 text-primary fw-bold text-decoration-none"
+                    as={Link}
+                    to="/register"
+                  >
+                    Registrarse
+                  </Button>
+                </div>
+              </Form>
+            </div>
           </Col>
         </Row>
       </Container>
