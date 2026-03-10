@@ -89,3 +89,32 @@
   font-weight: 700;
   color: #1e4c72;
 }
+.grupo-campo {
+  margin-bottom: 20px;
+}
+
+.campo-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.campo-input svg {
+  position: absolute;
+  left: 12px;
+  color: #1e4c72;
+}
+
+.campo-input input {
+  padding-left: 40px;
+  height: 48px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  transition: 0.2s;
+}
+
+.campo-input input:focus {
+  outline: none;
+  border-color: #2c7da0;
+  box-shadow: 0 0 0 3px rgba(44, 125, 160, 0.2);
+}
