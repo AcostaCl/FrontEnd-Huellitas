@@ -1,0 +1,8 @@
+.contenedor-login {
+  height: 100vh;
+  background: #f4fbff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
