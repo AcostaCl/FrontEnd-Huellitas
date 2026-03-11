@@ -122,7 +122,6 @@ const Login = () => {
                 <Button type="submit" className="boton-login">
                   Ingresar
                 </Button>
-
                 <div className="text-center mt-3">
                   <Button
                     variant="link"
