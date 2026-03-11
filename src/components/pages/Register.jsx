@@ -1,6 +1,7 @@
 import { useForm } from "react-hook-form";
 import { Container, Row, Col, Form, Button } from "react-bootstrap";
 import { FaUserAlt, FaLock } from "react-icons/fa";
+import { MdDriveFileRenameOutline } from "react-icons/md";
 import Swal from "sweetalert2";
 import "../../styles/register.css";
 import loginLogo from "../../assets/logo2vet.png";
@@ -71,6 +72,36 @@ const Register = () => {
                 onSubmit={handleSubmit(manejarRegistro, mostrarError)}
                 noValidate
               >
+                <Form.Group className="mb-3" controlId="nombreUsuario">
+                  <Form.Label>Nombre de usuario *</Form.Label>
+                  <div className="campo-input">
+                    <MdDriveFileRenameOutline />
+                    <Form.Control
+                      type="text"
+                      placeholder="Ej: Juan Pérez"
+                      className={`input-field ${
+                        errors.nombreUsuario ? "is-invalid" : ""
+                      }`}
+                      {...register("nombreUsuario", {
+                        required: "El nombre es obligatorio",
+                        minLength: {
+                          value: 2,
+                          message: "Debe tener al menos 2 caracteres",
+                        },
+                        maxLength: {
+                          value: 50,
+                          message: "Debe tener menos de 50 caracteres",
+                        },
+                      })}
+                    />
+                  </div>
+                  {errors.nombreUsuario && (
+                    <Form.Text className="text-danger small">
+                      {errors.nombreUsuario.message}
+                    </Form.Text>
+                  )}
+                </Form.Group>
+
                 <Form.Group className="mb-3" controlId="email">
                   <Form.Label>Correo electrónico *</Form.Label>
                   <div className="campo-input">
@@ -125,10 +156,30 @@ const Register = () => {
                     </Form.Text>
                   )}
                 </Form.Group>
-                <Button type="submit" className="boton-login">
-                  Ingresar
+                <Form.Group className="mb-3" controlId="confirmarPassword">
+                  <Form.Label>Confirmar contraseña *</Form.Label>
+                  <Form.Control
+                    type="password"
+                    placeholder="Vuelve a escribir tu contraseña"
+                    className={`input-field ${
+                      errors.confirmarPassword ? "is-invalid" : ""
+                    }`}
+                    {...register("confirmarPassword", {
+                      required: "Debes confirmar la contraseña",
+                      validate: (value) =>
+                        value === watch("password") ||
+                        "Las contraseñas no coinciden",
+                    })}
+                  />
+                  {errors.confirmarPassword && (
+                    <Form.Text className="text-danger small">
+                      {errors.confirmarPassword.message}
+                    </Form.Text>
+                  )}
+                </Form.Group>
+                <Button type="submit" className="boton-registro">
+                  Registrarse
                 </Button>
-
                 <div className="text-center mt-3">
                   <Button
                     variant="link"
