@@ -39,10 +39,10 @@ const Register = () => {
     });
   };
   return (
-    <section className="contenedor-login">
+    <section className="contenedor-registro">
       <Container fluid className="h-100">
         <Row className="h-100">
-          <Col md={6} className="panel-izquierdo">
+          <Col md={6} className="panel-izquierdo-registro">
             <div className="info-login">
               <svg className="blob blob1" viewBox="0 0 600 600">
                 <path
@@ -60,9 +60,9 @@ const Register = () => {
             </div>
           </Col>
           <Col md={6} className="panel-formulario">
-            <div className="tarjeta-login">
+            <div className="tarjeta-registro">
               <div className="encabezado-login">
-                <h2>Crear cuenta</h2>
+                <h2 className="text-warning">Crear cuenta</h2>
                 <p className="text-muted">
                   Completa el formulario para crear tu cuenta
                 </p>
@@ -180,25 +180,15 @@ const Register = () => {
                 <Button type="submit" className="boton-registro">
                   Registrarse
                 </Button>
-                <div className="text-center mt-3">
-                  <Button
-                    variant="link"
-                    className="p-0 text-primary text-decoration-none"
-                    as={Link}
-                    to="/error404"
-                  >
-                    ¿Olvidaste tu contraseña?
-                  </Button>
-                </div>
                 <div className="mt-3 d-flex justify-content-center align-items-center gap-1">
-                  <span className="text-muted small">¿No tienes cuenta?</span>
+                  <span className="text-muted small">¿Ya tienes cuenta?</span>
                   <Button
                     variant="link"
-                    className="p-0 text-primary fw-bold text-decoration-none"
+                    className="p-0 text-warning fw-bold text-decoration-none"
                     as={Link}
-                    to="/register"
+                    to="/login"
                   >
-                    Registrarse
+                    Iniciar sesión
                   </Button>
                 </div>
               </Form>

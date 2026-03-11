@@ -1,0 +1,39 @@
+.tarjeta-registro {
+  width: 100%;
+  max-width: 480px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+  padding: 40px;
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.panel-izquierdo-registro {
+  background: linear-gradient(135deg, #e1c08c, #d6d292, #e3d793);
+  clip-path: ellipse(100% 100% at 0% 50%);
+  position: relative;
+  z-index: 2;
+}
+
+.boton-registro {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #e1c08c, #e3d793);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.boton-registro:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.boton-registro:active {
+  transform: scale(0.97);
+}
