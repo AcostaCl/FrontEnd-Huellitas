@@ -75,7 +75,7 @@ const Register = () => {
                 <Form.Group className="mb-3" controlId="nombreUsuario">
                   <Form.Label>Nombre de usuario *</Form.Label>
                   <div className="campo-input">
-                    <MdDriveFileRenameOutline />
+                    <MdDriveFileRenameOutline className="text-warning" />
                     <Form.Control
                       type="text"
                       placeholder="Ej: Juan Pérez"
@@ -105,7 +105,7 @@ const Register = () => {
                 <Form.Group className="mb-3" controlId="email">
                   <Form.Label>Correo electrónico *</Form.Label>
                   <div className="campo-input">
-                    <FaUserAlt />
+                    <FaUserAlt className="text-warning" />
                     <Form.Control
                       type="email"
                       placeholder="Ej: mail@gmail.com"
@@ -132,7 +132,7 @@ const Register = () => {
                 <Form.Group className="mb-3" controlId="password">
                   <Form.Label>Contraseña *</Form.Label>
                   <div className="campo-input">
-                    <FaLock />
+                    <FaLock className="text-warning" />
                     <Form.Control
                       type="password"
                       placeholder="Ingresa tu contraseña"

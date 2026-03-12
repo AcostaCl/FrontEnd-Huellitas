@@ -37,3 +37,9 @@
 .boton-registro:active {
   transform: scale(0.97);
 }
+
+@media (max-width: 768px) {
+  .panel-izquierdo-registro {
+    display: none;
+  }
+}
