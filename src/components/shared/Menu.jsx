@@ -4,7 +4,7 @@ import "../../styles/menu.css";
 import logo from "../../assets/logovet.png";
 const Menu = () => {
   return (
-    <Navbar expand="md" className="vet-navbar">
+    <Navbar expand="lg" className="vet-navbar">
       <Container className="vet-container">
         <Navbar.Brand as={Link} to="/" className="vet-brand">
           <img
@@ -16,12 +16,15 @@ const Menu = () => {
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="main-navbar" />
         <Navbar.Collapse id="main-navbar">
-          <Nav className="mx-auto vet-nav">
+          <Nav className="md-auto vet-nav">
             <Nav.Link as={Link} to="/">
               Inicio
             </Nav.Link>
             <Nav.Link as={Link} to="/acerca-de">
               Acerca de
+            </Nav.Link>
+            <Nav.Link as={Link} to="/admin">
+              Administrador
             </Nav.Link>
             <Nav.Link as={Link} to="/pacientes">
               Pacientes
