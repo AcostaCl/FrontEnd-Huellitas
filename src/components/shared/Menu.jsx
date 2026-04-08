@@ -16,7 +16,7 @@ const Menu = () => {
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="main-navbar" />
         <Navbar.Collapse id="main-navbar">
-          <Nav className="md-auto vet-nav">
+          <Nav className="ms-auto vet-nav">
             <Nav.Link as={Link} to="/">
               Inicio
             </Nav.Link>
