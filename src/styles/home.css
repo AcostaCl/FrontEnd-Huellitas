@@ -396,6 +396,29 @@
   background: rgba(15, 76, 129, 0.05);
   border-radius: 50%;
 }
+.comentarios h2 {
+  color: #0f4c81;
+  font-size: 2.2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.comentarios-subtitulo {
+  color: #6c757d;
+  margin-bottom: 50px;
+  font-size: 1.1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.comentarios-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
 
 @media (max-width: 900px) {
   .hero-content {
