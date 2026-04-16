@@ -420,6 +420,27 @@
   z-index: 1;
 }
 
+.comentario-card {
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: 0.35s ease;
+  background: white;
+  max-width: 350px;
+  text-align: left;
+  position: relative;
+}
+
+.comentario-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.comentario-card .card-body {
+  padding: 25px;
+}
+
 @media (max-width: 900px) {
   .hero-content {
     flex-direction: column;
