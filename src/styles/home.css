@@ -459,6 +459,41 @@
   font-size: 1.1rem;
 }
 
+.comentario-texto {
+  color: #5f6c7b;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  font-style: italic;
+  margin-bottom: 25px;
+}
+
+.comentario-autor {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.autor-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.autor-info h6 {
+  margin: 0;
+  font-weight: 700;
+  color: #0f4c81;
+  font-size: 1rem;
+}
+
+.autor-info span {
+  color: #9ca3af;
+  font-size: 0.85rem;
+}
+
 @media (max-width: 900px) {
   .hero-content {
     flex-direction: column;
