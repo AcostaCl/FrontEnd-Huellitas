@@ -1,0 +1,44 @@
+.admin-table-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  padding-left: 35px;
+  border-radius: 8px;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.btn-primary-custom {
+  background: #0f4c81;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-primary-custom:hover {
+  background: #0c3b63;
+}
+
+.btn-admin svg {
+  font-size: 0.9rem;
+}
+
+.btn-admin:hover {
+  transform: scale(1.08);
+  transition: 0.2s;
+}
