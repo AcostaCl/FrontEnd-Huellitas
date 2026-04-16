@@ -26,7 +26,7 @@ const Products = () => {
                 <Button
                   as={Link}
                   to="/planes-info"
-                  className="btn-producto mt-auto"
+                  className="btn-plan mt-auto"
                 >
                   Ver más
                 </Button>

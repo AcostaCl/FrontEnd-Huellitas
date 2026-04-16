@@ -2,6 +2,7 @@ import { Card, Button } from "react-bootstrap";
 import { FaStethoscope } from "react-icons/fa";
 import { MdOutlineContentPasteSearch, MdOutlineBathtub } from "react-icons/md";
 import { BiInjection } from "react-icons/bi";
+import { Link } from "react-router";
 
 const Services = () => {
   return (
@@ -13,7 +14,9 @@ const Services = () => {
             <MdOutlineContentPasteSearch className="iconos-productos" />
             <Card.Title>Consultas</Card.Title>
             <Card.Text>Control completo de salud.</Card.Text>
-            <Button variant="light">Ver más</Button>
+            <Button as={Link} to="/servicios" className="btn-plan">
+              Ver mas
+            </Button>
           </Card.Body>
         </Card>
         <Card>
@@ -21,7 +24,9 @@ const Services = () => {
             <BiInjection className="iconos-productos" />
             <Card.Title>Vacunas</Card.Title>
             <Card.Text>Protección esencial.</Card.Text>
-            <Button variant="light">Ver más</Button>
+            <Button as={Link} to="/servicios" className="btn-plan">
+              Ver mas
+            </Button>
           </Card.Body>
         </Card>
         <Card>
@@ -29,7 +34,9 @@ const Services = () => {
             <FaStethoscope className="iconos-productos" />
             <Card.Title>Cirugía</Card.Title>
             <Card.Text>Procedimientos seguros.</Card.Text>
-            <Button variant="light">Ver más</Button>
+            <Button as={Link} to="/servicios" className="btn-plan">
+              Ver mas
+            </Button>
           </Card.Body>
         </Card>
         <Card>
@@ -37,7 +44,9 @@ const Services = () => {
             <MdOutlineBathtub className="iconos-productos" />
             <Card.Title>Estética</Card.Title>
             <Card.Text>Baño y corte.</Card.Text>
-            <Button variant="light">Ver más</Button>
+            <Button as={Link} to="/servicios" className="btn-plan">
+              Ver mas
+            </Button>
           </Card.Body>
         </Card>
       </div>

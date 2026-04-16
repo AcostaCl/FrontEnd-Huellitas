@@ -38,7 +38,7 @@ const Plans = () => {
                     <span className="icon">✓</span> Control de crecimiento
                   </li>
                 </ul>
-                <Button as={Link} to="/contacto" className="button">
+                <Button as={Link} to="/contacto" className="btn-plan">
                   Solicitar información
                 </Button>
               </div>
@@ -71,7 +71,7 @@ const Plans = () => {
                   </li>
                 </ul>
                 <div className="action">
-                  <Button as={Link} to="/contacto" className="button">
+                  <Button as={Link} to="/contacto" className="btn-plan">
                     Solicitar información
                   </Button>
                 </div>
@@ -105,7 +105,7 @@ const Plans = () => {
                   </li>
                 </ul>
                 <div className="action">
-                  <Button as={Link} to="/planes-info" className="button">
+                  <Button as={Link} to="/contacto" className="btn-plan">
                     Solicitar información
                   </Button>
                 </div>

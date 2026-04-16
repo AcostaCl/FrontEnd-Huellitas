@@ -153,20 +153,6 @@
   margin-bottom: 14px;
 }
 
-.btn-producto {
-  border: none;
-  background: #f7b500;
-  color: #1f2d3d;
-  font-weight: 700;
-  padding: 12px;
-  border-radius: 12px;
-  transition: 0.3s;
-}
-
-.btn-producto:hover {
-  background: #ffcc33;
-}
-
 .planes {
   background: #f8fbff;
   color: #0f4c81;
@@ -255,7 +241,7 @@
   margin-top: 1.25rem;
 }
 
-.plan .button {
+.btn-plan {
   background: #f7b500;
   border-radius: 8px;
   color: rgb(71, 72, 89);
@@ -267,8 +253,9 @@
   transition: 0.3s;
 }
 
-.plan .button:hover {
+.btn-plan:hover {
   background: #efd2a9;
+  color: rgb(70, 77, 95);
 }
 .marcas {
   background: #eef3f8;
