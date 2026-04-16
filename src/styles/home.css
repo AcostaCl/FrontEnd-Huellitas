@@ -375,6 +375,28 @@
   overflow: hidden;
 }
 
+.comentarios::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  left: -50px;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 193, 7, 0.1);
+  border-radius: 50%;
+}
+
+.comentarios::after {
+  content: "";
+  position: absolute;
+  bottom: -80px;
+  right: -80px;
+  width: 300px;
+  height: 300px;
+  background: rgba(15, 76, 129, 0.05);
+  border-radius: 50%;
+}
+
 @media (max-width: 900px) {
   .hero-content {
     flex-direction: column;
