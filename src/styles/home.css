@@ -441,6 +441,24 @@
   padding: 25px;
 }
 
+.quote-icon {
+  font-size: 2rem;
+  color: #ffc107;
+  opacity: 0.6;
+  margin-bottom: 15px;
+}
+
+.estrellas {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+
+.estrellas svg {
+  color: #ffc107;
+  font-size: 1.1rem;
+}
+
 @media (max-width: 900px) {
   .hero-content {
     flex-direction: column;
