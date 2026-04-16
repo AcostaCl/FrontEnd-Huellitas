@@ -367,6 +367,14 @@
   font-size: 0.9rem;
 }
 
+.comentarios {
+  padding: 80px 8%;
+  background: linear-gradient(135deg, #f8fbff 0%, #eef3f8 100%);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
 @media (max-width: 900px) {
   .hero-content {
     flex-direction: column;
