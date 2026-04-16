@@ -400,7 +400,6 @@
 
 .comentarios-container {
   display: flex;
-  justify-content: center;
   gap: 30px;
   flex-wrap: wrap;
   position: relative;
@@ -480,19 +479,13 @@
   color: #9ca3af;
   font-size: 0.85rem;
 }
-
-@media (max-width: 900px) {
-  .hero-content {
-    flex-direction: column;
-    text-align: center;
+@media (max-width: 576px) {
+  .hero-image {
+    display: none;
   }
 
-  .hero-image img {
-    width: 320px;
-  }
-
-  .hero-blob {
-    width: 300px;
-    height: 300px;
+  .btn-cita {
+    width: 100%;
+    margin-bottom: 30px;
   }
 }
