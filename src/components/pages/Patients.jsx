@@ -2,60 +2,32 @@ import { Table, Button, Form } from "react-bootstrap";
 import { FaEdit, FaTrash, FaEye, FaPlus, FaSearch } from "react-icons/fa";
 import { useState } from "react";
 import "../../styles/admin.css";
+import ModalPaciente from "../pages/ModalPacients";
 
 const patientsMock = [
   {
     id: 1,
-    owner: {
+    duenio: {
       nombre: "Carlos",
       apellido: "García",
       email: "carlos@mail.com",
       telefono: "123456789",
       direccion: "Calle 123",
     },
-    pet: {
+    mascota: {
       nombre: "Luna",
       especie: "Perro",
       raza: "Golden",
-    },
-  },
-  {
-    id: 2,
-    owner: {
-      nombre: "María",
-      apellido: "López",
-      email: "maria@mail.com",
-      telefono: "987654321",
-      direccion: "Avenida 456",
-    },
-    pet: {
-      nombre: "Michi",
-      especie: "Gato",
-      raza: "Siames",
-    },
-  },
-  {
-    id: 3,
-    owner: {
-      nombre: "Juan",
-      apellido: "Rodríguez",
-      email: "juan@mail.com",
-      telefono: "555555555",
-      direccion: "Boulevard 789",
-    },
-    pet: {
-      nombre: "Rocky",
-      especie: "Perro",
-      raza: "Bulldog",
     },
   },
 ];
 
 const Patients = () => {
   const [search, setSearch] = useState("");
+  const [mostrarModal, setMostrarModal] = useState(false);
 
   const filteredPatients = patientsMock.filter((p) =>
-    p.pet.nombre.toLowerCase().includes(search.toLowerCase()),
+    p.mascota.nombre.toLowerCase().includes(search.toLowerCase()),
   );
 
   return (
@@ -73,8 +45,10 @@ const Patients = () => {
               onChange={(e) => setSearch(e.target.value)}
             />
           </div>
-
-          <Button className="btn-primary-custom">
+          <Button
+            className="btn-primary-custom"
+            onClick={() => setMostrarModal(true)}
+          >
             <FaPlus /> Nuevo
           </Button>
         </div>
@@ -97,15 +71,15 @@ const Patients = () => {
         <tbody>
           {filteredPatients.map((p) => (
             <tr key={p.id}>
-              <td className="fw-semibold">{p.pet.nombre}</td>
-              <td>{p.pet.especie}</td>
-              <td>{p.pet.raza}</td>
+              <td className="fw-semibold">{p.mascota.nombre}</td>
+              <td>{p.mascota.especie}</td>
+              <td>{p.mascota.raza}</td>
               <td>
-                {p.owner.nombre} {p.owner.apellido}
+                {p.duenio.nombre} {p.duenio.apellido}
               </td>
-              <td>{p.owner.email}</td>
-              <td>{p.owner.telefono}</td>
-              <td>{p.owner.direccion}</td>
+              <td>{p.duenio.email}</td>
+              <td>{p.duenio.telefono}</td>
+              <td>{p.duenio.direccion}</td>
               <td className="text-center">
                 <div className="d-flex justify-content-center gap-2">
                   <button
@@ -134,6 +108,10 @@ const Patients = () => {
           ))}
         </tbody>
       </Table>
+      <ModalPaciente
+        show={mostrarModal}
+        handleClose={() => setMostrarModal(false)}
+      />
     </section>
   );
 };
